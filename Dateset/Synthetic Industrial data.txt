@@ -1,0 +1,195 @@
+text,label
+"The system shall prevent unauthorized personnel from altering the reactor pressure setpoints.",1
+"The system shall protect toxic gas monitoring logs against unauthenticated modification or deletion.",1
+"Only authorized plant engineers shall be permitted to override the emergency shutdown interlock.",1
+"The system shall automatically trigger the safety relief valve during extreme pressure buildup.",1
+"The system shall restrict access to the flare control parameters to certified shift supervisors.",1
+"Only secure encrypted connections shall be used to transmit critical gas detector alarm signals.",1
+"The system shall prevent continuous pumping when tank level sensors detect a high hazard threshold.",1
+"The system shall initiate an immediate emergency shutdown if pipeline pressure exceeds safety limits.",1
+"The system shall automatically isolate the fuel supply line upon detecting flameout in the industrial furnace.",1
+"The system shall restrict manual intervention of high-voltage circuit breakers to authenticated safety engineers.",1
+"The system shall trip the steam turbine immediately if vibration amplitude exceeds catastrophic safety thresholds.",1
+"The system shall enforce dual-operator authorization before opening high-pressure ammonia storage valves.",1
+"The system shall activate emergency deluge sprinklers automatically when infrared sensors confirm explosion risk.",1
+"The system shall prevent robotic arm operation whenever physical safety light curtains are breached.",1
+"The system shall lock out automated chemical feed systems if pH sensor fault alarms remain unacknowledged.",1
+"The system shall encrypt all emergency stop telemetry signals to prevent unauthorized signal spoofing or interception.",1
+"The system shall automatically depressurize the hydrocracking unit when reactor internal temperature exceeds thermal run-away limits.",1
+"Only safety compliance officers shall have administrative rights to modify industrial hazard interlock configurations.",1
+"The system shall initiate automated nitrogen purging if hydrocarbon vapor concentrations exceed 10% lower explosive limit.",1
+"The system shall prevent continuous boiler operation if primary water level drops below the critical low safety boundary.",1
+"The system shall restrict override capabilities of emergency isolation dampers to certified safety control rooms.",1
+"The system shall trigger an immediate plant-wide evacuation alarm upon detecting chlorine gas release above permissible limits.",1
+"The system shall automatically cut power to hydraulic presses if dual safety palm buttons are released during stroke.",1
+"The system shall log all safety interlock bypass attempts in a tamper-proof audit trail for regulatory compliance.",1
+"The system shall block remote maintenance access to automated safety instrumented systems (SIS) during active plant operation.",1
+"The system shall display the current temperature of the primary chemical reactor.",0
+"The system shall filter the active pumps by operational status and maintenance schedule.",0
+"The system shall generate a weekly summary report of raw material consumption.",0
+"The search results for historical pressure vessel logs shall be returned within five seconds.",0
+"The user interface shall present the pipeline layout in a clear graphical format.",0
+"The system shall allow operators to sort chemical storage tanks by volume.",0
+"The system shall refresh the control room dashboard display every thirty seconds.",0
+"The system shall update the inventory status after each batch transfer process.",0
+"The system shall allow users to export daily production metrics to spreadsheet files.",0
+"The system shall display active warning lights in a dedicated side panel.",0
+"The system shall filter historical process logs by date, time, and unit ID.",0
+"The system shall be intuitive and easy for control room operators to navigate.",0
+"The system shall print the shift hand-over documentation upon user request.",0
+"The system shall search for active valve status across all secondary processing lines.",0
+"The system shall allow operators to customize the layout of the reactor trend charts.",0
+"The system shall calculate the average throughput of the main distillation column daily.",0
+"The system shall display the operating hours of all auxiliary cooling pumps.",0
+"The system shall filter toxic gas concentration trends by specific monitoring zones.",0
+"The system shall update the visual status of the flare tower every minute.",0
+"The system shall respond to user navigation queries in less than two seconds.",0
+"The system shall render all flow rate diagrams using high-contrast color themes.",0
+"The system shall allow operators to sort HAZOP review records by action item.",0
+"The system shall display the total volume of liquid transferred per shift.",0
+"The system shall store historical ambient temperature readings for up to five years.",0
+"The system shall provide a search bar for locating specific valve identification tags.",0
+"The system shall display the operational status of the backup nitrogen generator.",0
+"The system shall allow users to organize reactor maintenance tasks into custom lists.",0
+"The system shall update the graphical trend line when new telemetry data arrives.",0
+"The system shall display steam pressure values in both bar and kilopascal units.",0
+"The system shall filter maintenance alerts by equipment type and process area.",0
+"The system shall be designed to be self-explanatory for new plant operators.",0
+"The system shall calculate the overall energy efficiency ratio for each heating jacket.",0
+"The system shall display the total runtime of the catalytic reformer units.",0
+"The system shall allow operators to search for past equipment calibration records.",0
+"The system shall refresh the list of active batch recipes on the main screen.",0
+"The system shall print the daily environmental discharge summary at midnight automatically.",0
+"The system shall display chemical concentration metrics in parts per million on screen.",0
+"The system shall sort all connected pressure sensors by their geographical zone.",0
+"The system shall allow the user to toggle between different plant layout views.",0
+"The system shall update the batch completion percentage indicator in real time.",0
+"The system shall provide a simple interface for updating operator contact details.",0
+"The system shall display the historical flow rates of the solvent feed line.",0
+"The system shall search the archive for previous solvent recovery inspection notes.",0
+"The system shall render process flow diagrams with standard engineering symbols clearly.",0
+"The system shall filter the alarm history table by severity level and duration.",0
+"The system shall display the current status of all secondary containment valves.",0
+"The system shall update the compressor speed reading on the supervisor monitor.",0
+"The system shall allow operators to annotate historical process anomalies with text notes.",0
+"The system shall sort heat exchanger efficiency records from highest to lowest.",0
+"The system shall display the total electrical power consumed by the process pumps.",0
+"The system shall provide a drop-down menu to select specific chemical storage units.",0
+"The system shall return search results for sensor serial numbers without noticeable delay.",0
+"The system shall display the active operational mode of the primary air compressor.",0
+"The system shall allow operators to filter conveyor belt speed logs by shift duration.",0
+"The system shall export weekly electric power consumption metrics to PDF format.",0
+"The system shall update the visual display of hydraulic oil temperature every ten seconds.",0
+"The system shall sort steam turbine maintenance schedules by assigned technician.",0
+"The system shall allow users to search for historic boiler efficiency reports by keyword.",0
+"The system shall render 3D CAD models of industrial machinery with zooming capability.",0
+"The system shall calculate the cumulative operational hours of auxiliary ventilation fans.",0
+"The system shall refresh the SCADA screen overview upon operator login within two seconds.",0
+"The system shall display current motor RPM values on the primary telemetry panel.",0
+"The system shall allow operators to annotate daily production logs with shift comments.",0
+"The system shall print physical equipment inventory tags on local thermal printers.",0
+"The system shall display liquid level indicators in percentage terms on the main dashboard.",0
+"The system shall filter active alarm lists by substation location and equipment ID.",0
+"The system shall provide a search bar for locating specific PLC IP addresses in the network map.",0
+"The system shall calculate daily raw water intake volume for cooling tower units.",0
+"The system shall allow operators to customize color schemes for process trend lines.",0
+"The system shall display steam flow rate measurements in kilograms per hour.",0
+"The system shall store historical lubricant viscosity readings for up to three years.",0
+"The system shall update batch recipe progress bars on screen in real-time.",0
+"The system shall allow users to sort industrial pump catalog records by flow capacity.",0
+"The system shall display historical ambient humidity levels across manufacturing bays.",0
+"The system shall export raw telemetry data to CSV format for external analysis.",0
+"The system shall render electrical single-line diagrams using standard IEEE symbols.",0
+"The system shall refresh heat exchanger inlet temperature graphs every fifteen seconds.",0
+"The system shall allow operators to group field instruments by physical plant sector.",0
+"The system shall display total mass flow rates across secondary steam headers.",0
+"The system shall provide drop-down filters for selecting specific gas turbine units.",0
+"The system shall search past maintenance logs for specific spare part numbers.",0
+"The system shall display the current firmware version of all connected field controllers.",0
+"The system shall update furnace wall temperature heatmaps every minute.",0
+"The system shall allow users to schedule automatic weekly report generation.",0
+"The system shall calculate average daily natural gas consumption for process heaters.",0
+"The system shall display motor winding temperatures in both Celsius and Fahrenheit.",0
+"The system shall filter historical valve actuation times by line diameter.",0
+"The system shall provide a clear graphical interface for operator shift handovers.",0
+"The system shall store vibration spectrum data for predictive maintenance analysis.",0
+"The system shall display the status of backup battery supplies on the auxiliary panel.",0
+"The system shall allow operators to search for equipment tag names by partial string matching.",0
+"The system shall update the graphical display of dust collector differential pressure.",0
+"The system shall render piping and instrumentation diagrams (P&ID) without visible distortion.",0
+"The system shall calculate thermal efficiency metrics for industrial boilers daily.",0
+"The system shall allow operators to reorder control dashboard widgets using drag-and-drop.",0
+"The system shall display the remaining lifespan percentage of air intake filters.",0
+"The system shall filter pump runtime records by maintenance priority category.",0
+"The system shall print monthly environmental emission summaries automatically.",0
+"The system shall allow users to archive past process telemetry files to cold storage.",0
+"The system shall display feed rate trends for raw material hoppers.",0
+"The system shall search equipment manuals stored in PDF format by index terms.",0
+"The system shall update compressed air line pressure readouts on the supervisor console.",0
+"The system shall display the status of cooling tower water treatment dosing pumps.",0
+"The system shall allow operators to compare current furnace fuel consumption with historical baselines.",0
+"The system shall filter electrical power quality events by harmonic distortion levels.",0
+"The system shall render process alarms in chronological order on the main alarm banner.",0
+"The system shall calculate total condensate recovery volume across the plant.",0
+"The system shall update the visual status of conveyor motor drives every five seconds.",0
+"The system shall allow users to export operator event logs for auditing purposes.",0
+"The system shall display current output voltage from solar power inverter units.",0
+"The system shall store historical flue gas oxygen concentration readings.",0
+"The system shall provide quick-action links to standard operating procedure documents.",0
+"The system shall filter motor current telemetry by phase and overload status.",0
+"The system shall update the visual layout of industrial chiller loops automatically.",0
+"The system shall calculate daily chemical additive dosages for water purification systems.",0
+"The system shall display operating hours for emergency diesel generator sets.",0
+"The system shall allow operators to search for calibration certificates by date range.",0
+"The system shall refresh the overview map of outdoor tank farms every thirty seconds.",0
+"The system shall display steam trap operational status across all heating distribution lines.",0
+"The system shall allow users to customize notification sounds for non-critical warnings.",0
+"The system shall calculate the peak electrical demand load for the manufacturing facility.",0
+"The system shall display current belt tension values for automated assembly lines.",0
+"The system shall filter historical batch quality scores by product grade.",0
+"The system shall update oxygen concentration readouts in combustion air ducts.",0
+"The system shall allow operators to view historical transformer oil temperature trends.",0
+"The system shall search for active field device diagnostics across Profibus networks.",0
+"The system shall display feed water pump discharge pressures in bar gauge.",0
+"The system shall render historical trend graphs with multi-axis support.",0
+"The system shall calculate energy loss estimates across uninsulated piping runs.",0
+"The system shall allow operators to flag telemetry sensors for routine inspection.",0
+"The system shall update the operational state display of automated packaging lines.",0
+"The system shall display total volume of wastewater treated per operating shift.",0
+"The system shall filter maintenance work orders by assigned contractor crew.",0
+"The system shall allow users to toggle between metric and imperial unit displays.",0
+"The system shall calculate the coefficient of performance for industrial refrigeration units.",0
+"The system shall display historical lime kiln operating temperatures.",0
+"The system shall store historical raw material moisture content measurements.",0
+"The system shall provide drop-down lists for selecting field instrument calibration ranges.",0
+"The system shall update the graphical display of dust extraction fan speed.",0
+"The system shall allow operators to sort heat exchanger cleaning records by date.",0
+"The system shall display total compressed air consumption by production shop.",0
+"The system shall search the plant asset management database for serial numbers.",0
+"The system shall filter motor bearing temperature records by alarm thresholds.",0
+"The system shall render high-density process data in responsive table layouts.",0
+"The system shall calculate average stack gas velocity in meters per second.",0
+"The system shall display current operational efficiency for steam methane reformers.",0
+"The system shall allow users to generate custom CSV exports of sensor readings.",0
+"The system shall update the visual indicator for water demineralization bed status.",0
+"The system shall store historical telemetry logs in compressed binary format.",0
+"The system shall display active status lights for auxiliary lube oil pumps.",0
+"The system shall allow operators to filter historic boiler blowdown events by frequency.",0
+"The system shall refresh the layout of electrical distribution panels upon selection.",0
+"The system shall calculate total steam generation from heat recovery steam generators.",0
+"The system shall display current speed settings for variable frequency drives.",0
+"The system shall search for active motor fault codes across Modbus communication lines.",0
+"The system shall allow users to print shift handover notes directly from the dashboard.",0
+"The system shall update slurry density readouts in mineral processing circuits.",0
+"The system shall display historical coal conveyor load weights per hour.",0
+"The system shall filter pneumatic actuator stroke times by valve tag number.",0
+"The system shall calculate total plant water recycling efficiency percentage.",0
+"The system shall allow operators to adjust display contrast for outdoor control terminals.",0
+"The system shall display current voltage and amperage for electric arc furnaces.",0
+"The system shall update status indicators for automated guided vehicles on plant floors.",0
+"The system shall search historical maintenance records for pump impeller replacements.",0
+"The system shall display nitrogen blanket pressure in liquid storage tanks.",0
+"The system shall calculate overall equipment effectiveness (OEE) for assembly cells.",0
+"The system shall allow users to export environmental noise monitoring logs.",0
+"The system shall filter telemetry signals by signal quality and reliability tags.",0
+"The system shall calculate total plant compressed air leak rate estimates for predictive maintenance.",0

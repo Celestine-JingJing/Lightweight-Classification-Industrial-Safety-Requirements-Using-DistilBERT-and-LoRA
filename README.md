@@ -6,7 +6,7 @@
 This repository contains the official implementation code and empirical benchmark evaluation for the research thesis.
 
 - **Model Architecture:** DistilBERT + Low-Rank Adaptation (LoRA, Rank 8)
-- **Datasets:** PROMISE Benchmark Dataset (In-Domain) & Synthetic Industrial Safety Dataset (Out-of-Domain)
+- **Datasets:** PROMISE_exp benchmark (In-Domain) & synthetic industrial safety dataset (Out-of-Domain), available in the Dataset folder.
 - **Key Empirical Results:**
   - **In-Domain Performance:** Safety Recall of **0.9200** while updating only **1.09%** of total parameters (739,586 weights).
   - **Out-of-Domain Adaptation:** Few-Shot LoRA Adaptation achieves **1.0000** across all classification metrics within **3.99 seconds** and an ultralow inference latency of **0.703 ms/sample**.
